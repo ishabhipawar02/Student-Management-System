@@ -1,2 +1,2 @@
 # Student-Management-System
-A web application to manage student records
+A web application to manage student records.
